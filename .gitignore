@@ -26,8 +26,6 @@ frontend/.eslintcache
 backend/results/
 
 # --- Environment & secrets ---
-.env
-.env.*
 !.env.example
 
 # --- Logs ---
@@ -39,7 +37,6 @@ pnpm-debug.log*
 
 # --- IDE & OS ---
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
@@ -63,3 +60,5 @@ backend/models/
 
 # Cursor default files
 .cursor
+config.bat
+node_modules
