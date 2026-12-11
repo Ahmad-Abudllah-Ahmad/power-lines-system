@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build",
+    "dev": "node init && node initiate && vite",
+    "build": "node init && node initiate && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
